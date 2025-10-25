@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Place Order - A Witch's Lair</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://use.typekit.net/yiz7fky.css">
+    </head>
+    <body>
+        <header>
+            <img id="NBL" src="resources/NBL.png" alt="blue branch left">
+            <img id="NBR" src="resources/NBR.png" alt=" blue branch right">
+            <img id="header-img" src="resources/AWL logo gif.gif" alt="web logo"/>
+            <nav> 
+                <ul>
+                    <li><a href="index.html"> Company </a></li>
+                    <li><a href="menu.html">Menu </a></li>
+                    <li class="border"><a href="place-order.html"> Place Order </a> </li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <div class="order-container">
+                <div class="order-dishes">
+                    <h2 class="order-title">Select Your Magical Dishes</h2>
+                    <div class="card-grid">
+                        <div class="menu-card selectable-card" data-dish="Dragonfire Roast" data-price="15.99">
+                            <div class="card-body">
+                                <img src="resources/dragonfire roast.png" alt="dragonfire roast">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Dragonfire Roast</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Dragonfire Roast', -1)">-</button>
+                                    <span class="quantity" id="qty-Dragonfire Roast">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Dragonfire Roast', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Hexed Harvest Pie" data-price="12.99">
+                            <div class="card-body">
+                                <img src="resources/Hexed Harvest Pie.png" alt="hexed harvest pie">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Hexed Harvest Pie</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Hexed Harvest Pie', -1)">-</button>
+                                    <span class="quantity" id="qty-Hexed Harvest Pie">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Hexed Harvest Pie', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Shadowfang Burger" data-price="13.99">
+                            <div class="card-body">
+                                <img src="resources/Shadowfang Burger.png" alt="shadowfang burger">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Shadowfang Burger</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Shadowfang Burger', -1)">-</button>
+                                    <span class="quantity" id="qty-Shadowfang Burger">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Shadowfang Burger', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Sirens' Ink Pasta" data-price="14.99">
+                            <div class="card-body">
+                                <img src="resources/Sirens’ Ink Pasta.png" alt="sirens ink pasta">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Sirens' Ink Pasta</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Sirens\' Ink Pasta', -1)">-</button>
+                                    <span class="quantity" id="qty-Sirens' Ink Pasta">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Sirens\' Ink Pasta', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Phoenix Flame Latte" data-price="6.99">
+                            <div class="card-body">
+                                <img src="resources/Phoenix Flame Latte.png" alt="phoenix flame latte">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Phoenix Flame Latte</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Phoenix Flame Latte', -1)">-</button>
+                                    <span class="quantity" id="qty-Phoenix Flame Latte">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Phoenix Flame Latte', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Elderwood Brew" data-price="5.99">
+                            <div class="card-body">
+                                <img src="resources/Elderwood Brew.png" alt="elderwood brew">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Elderwood Brew</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Elderwood Brew', -1)">-</button>
+                                    <span class="quantity" id="qty-Elderwood Brew">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Elderwood Brew', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Moonlit Cocoa" data-price="7.99">
+                            <div class="card-body">
+                                <img src="resources/Moonlit Cocoa.png" alt="moonlit cocoa">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Moonlit Cocoa</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Moonlit Cocoa', -1)">-</button>
+                                    <span class="quantity" id="qty-Moonlit Cocoa">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Moonlit Cocoa', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Witch's Hearth Chai" data-price="6.49">
+                            <div class="card-body">
+                                <img src="resources/Witch’s Hearth Chai.png" alt="witchs hearth chai">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Witch's Hearth Chai</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Witch\'s Hearth Chai', -1)">-</button>
+                                    <span class="quantity" id="qty-Witch's Hearth Chai">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Witch\'s Hearth Chai', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Frozen Moonlight Fizz" data-price="8.99">
+                            <div class="card-body">
+                                <img src="resources/Frozen Moonlight Fizz.png" alt="frozen moonlight fizz">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Frozen Moonlight Fizz</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Frozen Moonlight Fizz', -1)">-</button>
+                                    <span class="quantity" id="qty-Frozen Moonlight Fizz">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Frozen Moonlight Fizz', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Enchanted Berry Mist" data-price="9.99">
+                            <div class="card-body">
+                                <img src="resources/Enchanted Berry Mist.png" alt="enchanted berry mist">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Enchanted Berry Mist</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Enchanted Berry Mist', -1)">-</button>
+                                    <span class="quantity" id="qty-Enchanted Berry Mist">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Enchanted Berry Mist', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Crystal Shard Cold Brew" data-price="7.49">
+                            <div class="card-body">
+                                <img src="resources/Crystal Shard Cold Brew.png" alt="crystal shard cold brew">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Crystal Shard Cold Brew</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Crystal Shard Cold Brew', -1)">-</button>
+                                    <span class="quantity" id="qty-Crystal Shard Cold Brew">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Crystal Shard Cold Brew', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card selectable-card" data-dish="Mermaid's Breath Lemonade" data-price="6.99">
+                            <div class="card-body">
+                                <img src="resources/Mermaid’s Breath Lemonade.png" alt="mermaids breath lemonade">
+                            </div>
+                            <div class="card-footer">
+                                <div class="dish-name">Mermaid's Breath Lemonade</div>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus" onclick="adjustQuantity('Mermaid\'s Breath Lemonade', -1)">-</button>
+                                    <span class="quantity" id="qty-Mermaid's Breath Lemonade">0</span>
+                                    <button class="qty-btn plus" onclick="adjustQuantity('Mermaid\'s Breath Lemonade', 1)">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-summary-panel">
+                    <h2 class="order-title">Your Order</h2>
+                    <div class="order-summary">
+                        <div id="order-items"></div>
+                        <div class="order-total">
+                            <strong>Total: $<span id="total-amount">0.00</span></strong>
+                        </div>
+                        <button class="clear-btn" onclick="clearOrder()">Clear All</button>
+                    </div>
+                    
+                    <form class="customer-form" id="order-form">
+                        <h3>Customer Information</h3>
+                        <div class="form-group">
+                            <label for="customer-name">Name *</label>
+                            <input type="text" id="customer-name" name="customer_name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-info">Contact Info *</label>
+                            <input type="text" id="contact-info" name="contact_info" placeholder="Phone or Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="delivery-address">Delivery Address *</label>
+                            <textarea id="delivery-address" name="delivery_address" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="delivery-method">Delivery Method</label>
+                            <select id="delivery-method" name="delivery_method">
+                                <option value="Broomstick">Delivery by Broomstick</option>
+                                <option value="Teleportation">Premium Teleportation</option>
+                                <option value="Cauldron">Cauldron Pickup</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="payment-method">Payment Method</label>
+                            <select id="payment-method" name="payment_method">
+                                <option value="Cash">Cash</option>
+                                <option value="Card">Card</option>
+                                <option value="Online">Online</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="special-instructions">Special Instructions</label>
+                            <textarea id="special-instructions" name="special_instructions" rows="2" placeholder="Any special requests or notes..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Place Order</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div>
+                <img class= "smlogos" src="resources/fb.png" alt="facebook">
+                <img class= "smlogos" src="resources/insta.png" alt="instagram">
+                <img class= "smlogos" src="resources/x.png" alt="x (previously twitter)">
+            </div>
+            <div>
+                <ul>
+                    <li><a href="terms-of-use.html"> Terms of Use </a></li>
+                    <li><a href="privacy-policy.html"> Privacy Policy </a></li>
+                    <li><a href="responsibility-disclosure.html"> Responsibility Disclosure </a></li>
+                    <li><a href="cookie-preferences.html"> Cookie Preferences </a></li>
+                </ul>
+            </div>
+            <div>
+                <p> © A Witch's Lair </p>
+                <p><em>Conjured by @finifenmaa</em></p>
+            </div>
+        </footer>
+
+        <div id="toast" class="toast"></div>
+        <script src="order.js"></script>
+    </body>
+</html>
